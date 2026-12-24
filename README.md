@@ -2,8 +2,6 @@
 
 A compact [OpenCode Desktop](https://opencode.ai/) GUI plugin that shows your **Kimi For Coding** (Moonshot AI) subscription quota as a small ring indicator in the session header, with a popover showing 5-hour, monthly, optional weekly, and Extra Usage limits.
 
-[Русская версия README](README.ru.md)
-
 ![Kimi Quota widget in OpenCode Desktop](docs/screenshot.png)
 
 ## Features
