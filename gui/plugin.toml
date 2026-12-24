@@ -1,0 +1,8 @@
+id = "opencode-kimi-quota"
+name = "Kimi Quota"
+version = "0.1.0"
+contract = "1.21"
+description = "Kimi For Coding subscription quota ring in the session header with a hover/click popover"
+entry = "init.js"
+capabilities = ["server-write"]
+license = "MIT"

@@ -1,0 +1,33 @@
+{
+  "name": "opencode-kimi-quota",
+  "version": "0.1.0",
+  "description": "Kimi For Coding subscription quota ring and popover for OpenCode Desktop",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nick Berezhnyak",
+  "homepage": "https://github.com/berezhnyak/opencode-kimi-quota",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/berezhnyak/opencode-kimi-quota.git"
+  },
+  "bugs": {
+    "url": "https://github.com/berezhnyak/opencode-kimi-quota/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "kimi",
+    "kimi-for-coding",
+    "moonshot",
+    "quota"
+  ],
+  "exports": {
+    ".": "./src/server.js",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui"
+  ]
+}
